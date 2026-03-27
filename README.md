@@ -10,4 +10,5 @@ framework, Extent Report as the reporting.
 This test was done in web browser(Chrome) with the plugin from Boni
 Garcia
 
-My Java version is Java 17
+Edited at 27th March 2026
+I used Java 11 (NOT Java 17) for this
